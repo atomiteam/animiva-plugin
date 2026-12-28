@@ -1,7 +1,12 @@
 {
   "name": "animiva",
-  "owner": { "name": "Animiva", "email": "support@animiva.org", "url": "https://animiva.org" },
-  "metadata": { "description": "The Animiva plugin for teachers" },
+  "owner": {
+    "name": "Animiva",
+    "url": "https://animiva.org"
+  },
+  "metadata": {
+    "description": "The Animiva plugin for teachers"
+  },
   "plugins": [
     {
       "name": "animiva",

@@ -1,10 +1,9 @@
 {
   "name": "animiva",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Prepare, edit and publish your Animiva lessons with Claude. Lessons use Animiva's step-by-step classroom animations.",
   "author": {
     "name": "Animiva",
-    "email": "support@animiva.org",
     "url": "https://animiva.org"
   },
   "homepage": "https://animiva.org/claude.html",

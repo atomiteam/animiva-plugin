@@ -29,4 +29,4 @@ Claude cannot delete your lessons or courses. To end access, open **Connected ap
 
 - Setup and problems: https://animiva.org/claude.html
 - Privacy: https://animiva.org/privacy.html
-- Contact: support@animiva.org
+- Contact: https://animiva.org/support
