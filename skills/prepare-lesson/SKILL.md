@@ -7,6 +7,10 @@ description: Prepares or edits a lesson draft in the teacher's Animiva account. 
 
 Drafts are private to the teacher, so create them without a long interview. Work in the teacher's language.
 
+## Design rules
+
+Read `references/animation-guide.md` before the first lesson of a conversation, and follow it. In short: keep the scene calm and let only the taught thing stand out, give each step one idea, keep words short for the age, and leave out what the goal does not need. If the teacher wants something else, do it and say in one sentence what it may cost.
+
 ## Prepare a new lesson
 
 1. Find out the topic and the grade. Ask only if the request does not say. If the country matters for the grade, pass its two-letter code.
