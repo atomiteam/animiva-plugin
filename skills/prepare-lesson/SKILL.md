@@ -1,6 +1,6 @@
 ---
 name: prepare-lesson
-description: Prepares or edits a lesson draft in the teacher's Animiva account. Use when a teacher asks to "prepare a lesson", "make a lesson draft", "plan a class with animations", "change my lesson", "adapt this lesson", or names Animiva together with a topic or grade.
+description: Prepares or edits a lesson draft in the teacher's Animiva account. Use when a teacher asks to "prepare a lesson", "make a lesson draft", "plan a class with animations", "change my lesson", "adapt this lesson", "add a funny character", "make it more fun", or names Animiva together with a topic or grade.
 ---
 
 # Prepare or edit an Animiva lesson
@@ -24,6 +24,17 @@ Drafts are private to the teacher, so create them without a long interview. Work
 1. Find it with `list_my_lessons`, then read it with `get_lesson`. If more than one lesson matches, ask which one.
 2. The `animations` list replaces the whole list. Send every animation that should stay, with its existing changes.
 3. If the lesson is published, say that other teachers still see the old version, and offer to republish it.
+
+## Add a cartoon character
+
+Animiva has sixteen original cartoon characters, ink people and things that came alive, that stand beside an animation, move and speak.
+
+1. Call `find_characters`. It lists the characters and explains the fields. Suggest one that fits the topic if the teacher names none.
+2. Get the step ids with `get_animation`, then put the character in `custom.characters` of that animation. Keep the other changes in the same `custom`.
+3. Let it speak in the lesson's language at two or three steps, with short lines that fit the step. `beside` covers nothing, so use it unless the teacher wants another place.
+4. The character may be silly, but the class must not be left with a wrong fact.
+
+Use only Animiva's characters. If the teacher asks for one from a film, game or brand, say that it cannot be added and offer the closest Animiva character.
 
 ## Accuracy
 

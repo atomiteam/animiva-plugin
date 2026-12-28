@@ -6,6 +6,7 @@ Animiva helps teachers present short, step-by-step animations in class. This plu
 
 - **Prepare lesson drafts** from Animiva's animations and ready-made lessons
 - **Edit** the title, notes, words, numbers and steps of your lessons
+- **Add funny cartoon characters** from [Animiva's own cast](https://animiva.org/characters.html) that react to the steps
 - **Publish and republish** a lesson after you agree to what will be public
 - **List your own lessons** and see which ones are published
 
