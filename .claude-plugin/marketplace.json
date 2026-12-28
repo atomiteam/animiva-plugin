@@ -1,0 +1,14 @@
+{
+  "name": "animiva",
+  "owner": { "name": "Animiva", "email": "support@animiva.org", "url": "https://animiva.org" },
+  "metadata": { "description": "The Animiva plugin for teachers" },
+  "plugins": [
+    {
+      "name": "animiva",
+      "source": "./",
+      "description": "Prepare, edit and publish your Animiva lessons with Claude. Lessons use Animiva's step-by-step classroom animations.",
+      "category": "education",
+      "homepage": "https://animiva.org"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "animiva": { "type": "http", "url": "https://animiva.org/mcp" }
+  }
+}
