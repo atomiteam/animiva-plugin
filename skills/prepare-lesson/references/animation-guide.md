@@ -74,17 +74,6 @@ These numbers are ours. Adapt them to the class.
 
 ## Where this comes from
 
-- Emotional design (pleasant colors, faces): positive effect on retention, d = 0.39, and comprehension, d = 0.32, in 33 samples. The pleasant colors studied were mostly warm, bright and saturated, so this does not prove that soft is better. [Brom et al. 2018](https://doi.org/10.1016/j.edurev.2018.09.004). A larger update found similar effects. [Wong and Adesope 2021](https://ifp.nyu.edu/?p=1490708)
-- Color contrast between important and decorative parts improved learning in two samples (128 and 140 students). Color alone improved mood and motivation, not learning. [Frontiers in Psychology 2024](https://doi.org/10.3389/fpsyg.2024.1393113)
-- Children aged 4–7 were more attracted to toys as colors became lighter and less saturated, until they became too pale. Only 18 children, and toys, not lessons. [Study on color gradients](https://pmc.ncbi.nlm.nih.gov/articles/PMC10771309/)
-- A strongly colored table disturbed structured play. Only 15 children aged 3–4. [Stern-Ellran et al. 2016](https://doi.org/10.3389/fpsyg.2016.01661)
-- Leaving out extras, highlighting, labels close to the picture, words and motion together, stops between parts: median effects of 0.86, 0.70, 0.82, 1.31 and 0.67, mostly from short laboratory studies. [Mayer's principles](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf). A separate review of highlighting found a smaller effect, d = 0.38. [Alpizar et al. 2020](https://doi.org/10.1007/s11423-020-09748-7)
-- Interesting but irrelevant extras: small negative effect, g = -0.16, in 50 studies. [Meta-analysis 2026](https://www.eurekalert.org/news-releases/1127304)
-- Characters: g = 0.42 for learning and 0.48 for motivation in K–12. [Review of pedagogical agents](https://par.nsf.gov/servlets/purl/10591742). Another review found a smaller overall effect, g = 0.20, and flat characters did better than 3D ones. [Castro-Alonso et al. 2021](https://research.birmingham.ac.uk/en/publications/effectiveness-of-multimedia-pedagogical-agents-predicted-by-diver/)
-- Animation against still pictures: d = 0.37. [Höffler and Leutner 2007](https://wikicap.ulb.be/images/e/ef/Hoffler_Leutner_2007.pdf)
-- Stops: [Rey et al. 2019](https://doi.org/10.1007/s10648-018-9456-4)
-- Type size and line length in grades 2 and 5: [PLoS ONE 2013](https://doaj.org/article/4b393b5e9f87496da73aa680a5986392). Fonts for children: [Education Sciences 2024](https://mdpi.com/2227-7102/14/8/854/htm)
-- Speed of web animation: [web.dev](https://web.dev/articles/choosing-the-right-easing?hl=en)
-- Accessibility: [contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html), [shapes](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html), [moving content](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide), [flashes](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes.html)
+The rules marked [strong] and [some] come from published studies on multimedia learning, emotional design, teaching characters, color, and reading. The full list of studies, with links, is in the animation guide on the Animiva website.
 
-Last updated: 29 December 2026.
+Last updated: 31 December 2026.
