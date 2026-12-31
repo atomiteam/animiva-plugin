@@ -5,6 +5,7 @@ Animiva helps teachers present short, step-by-step animations in class. This plu
 ## What it does
 
 - **Prepare lesson drafts** from Animiva's animations and ready-made lessons
+- **Make new animations** from Animiva's drawing parts when nothing in the library fits
 - **Edit** the title, notes, words, numbers and steps of your lessons
 - **Add funny cartoon characters** from [Animiva's own cast](https://animiva.org/characters.html) that react to the steps
 - **Publish and republish** a lesson after you agree to what will be public
@@ -22,7 +23,7 @@ Try: "Prepare a lesson on equal groups for my 2nd graders" or "Which of my lesso
 
 ## What it connects to
 
-The plugin contains two skills and one connection, to `https://animiva.org/mcp`. It runs no code on your computer and reads no files or stored keys. Claude sends Animiva only the lesson details that a request needs. Animiva returns only your own courses and lessons, and its public library of animations.
+The plugin contains two skills and one connection, to `https://animiva.org/mcp`. It runs no code on your computer and reads no files or stored keys. Claude sends Animiva only the lesson details that a request needs. Animiva returns only your own courses, lessons and animations, its public library, and the rules for making new animations.
 
 Claude cannot delete your lessons or courses. To end access, open **Connected apps** on animiva.org.
 

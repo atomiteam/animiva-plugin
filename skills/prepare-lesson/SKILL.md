@@ -1,6 +1,6 @@
 ---
 name: prepare-lesson
-description: Prepares or edits a lesson draft in the teacher's Animiva account. Use when a teacher asks to "prepare a lesson", "make a lesson draft", "plan a class with animations", "change my lesson", "adapt this lesson", "add a funny character", "make it more fun", or names Animiva together with a topic or grade.
+description: Prepares or edits a lesson draft in the teacher's Animiva account. Use when a teacher asks to "prepare a lesson", "make a lesson draft", "plan a class with animations", "change my lesson", "adapt this lesson", "add a funny character", "make it more fun", "draw an animation", "make a new animation about", or names Animiva together with a topic or grade.
 ---
 
 # Prepare or edit an Animiva lesson
@@ -14,7 +14,7 @@ Read `references/animation-guide.md` before the first lesson of a conversation, 
 ## Prepare a new lesson
 
 1. Find out the topic and the grade. Ask only if the request does not say. If the country matters for the grade, pass its two-letter code.
-2. Call `find_animations`. The library is in English, so search with English topic words. If nothing fits, say so and offer the closest results. Animations cannot be drawn on request.
+2. Call `find_animations`. English topic words find every lesson; words in the teacher's language may find those that have a translation. If nothing fits, or the teacher wants their own animation, make a new one as described below.
 3. Call `get_animation` for the best match. Read its steps and, if there is one, its ready-made teaching plan.
 4. Call `list_my_lessons` to see the teacher's courses. Use a course that fits the subject and grade. If none fits, make one with `new_course`.
 5. Call `create_lesson_draft`:
@@ -22,6 +22,17 @@ Read `references/animation-guide.md` before the first lesson of a conversation, 
    - Write notes that a teacher can use at a glance: `Goal: …`, key words, an opening question, a practice question with its answer, and a common mistake to watch for.
    - Match numbers, examples and wording to the class. When a number in the animation changes, change every step that mentions it.
 6. Tell the teacher what the draft covers in two or three sentences and give the edit link and the present link. Offer to change it or publish it.
+
+## Make a new animation
+
+1. Prefer the library, because experts can check it. Make a new animation when nothing there teaches the idea, or when the teacher asks for one.
+2. Call `how_to_draw` without parts to see what can be drawn. Choose 1 to 6 parts that really show the idea. If Animiva cannot draw it, say so and offer something close. Never let a part stand for something else.
+3. Call `how_to_draw` again with these parts. Write down the one idea of each step, then write the draft in the form it returns. Use the teacher's language.
+4. Call `create_animation`. If it reports a problem, fix exactly that and send the whole draft again.
+5. Put the animation into a lesson in the same turn with `create_lesson_draft` or `update_lesson`. An animation that no lesson uses is deleted after a day.
+6. You cannot see the result. Give the teacher the present link and ask them to watch every step and to check facts and numbers before class.
+
+To change a drawing later, read it with `get_animation`, change its `drawing`, save it with `create_animation`, and replace the old animation in the lesson. For new words or numbers only, `custom` is enough.
 
 ## Edit a lesson
 
